@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marry in Georgia — Fast & Legal Marriage Registration in 24 Hours</title>
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-cream: #FAF8F5;
+            --bg-white: #FFFFFF;
+            --primary-green: #1B3B36;
+            --accent-gold: #C5A059;
+            --accent-gold-hover: #B08D49;
+            --text-dark: #1E2423;
+            --text-muted: #5C6664;
+            --border-light: #E6E1D8;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; scroll-behavior: smooth; }
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: var(--bg-cream); color: var(--text-dark); line-height: 1.6; }
+        h1, h2, h3, .serif { font-family: 'Cormorant Garamond', serif; font-weight: 700; line-height: 1.2; }
+        .container { max-width: 1140px; margin: 0 auto; padding: 0 20px; }
+
+        /* Navigation */
+        header { background-color: rgba(250, 248, 245, 0.95); backdrop-filter: blur(10px); position: fixed; width: 100%; top: 0; z-index: 1000; border-bottom: 1px solid var(--border-light); }
+        .nav-wrapper { display: flex; justify-content: space-between; align-items: center; height: 80px; }
+        .logo { font-family: 'Cormorant Garamond', serif; font-size: 28px; font-weight: 700; color: var(--primary-green); text-decoration: none; }
+        .logo span { color: var(--accent-gold); }
+        .nav-links { display: flex; gap: 28px; list-style: none; align-items: center; }
+        .nav-links a { text-decoration: none; color: var(--text-dark); font-weight: 500; font-size: 15px; transition: color 0.3s; }
+        .nav-links a:hover { color: var(--accent-gold); }
+        .lang-btn { border: 1px solid var(--border-light); padding: 4px 10px; border-radius: 4px; font-size: 13px !important; font-weight: 600 !important; }
+
+        .btn { display: inline-block; padding: 14px 28px; border-radius: 6px; font-weight: 600; text-decoration: none; transition: all 0.3s ease; cursor: pointer; border: none; font-size: 15px; }
+        .btn-primary { background-color: var(--accent-gold); color: var(--bg-white); }
+        .btn-primary:hover { background-color: var(--accent-gold-hover); transform: translateY(-2px); }
+        .btn-outline { border: 1.5px solid var(--bg-white); color: var(--bg-white); background: rgba(0, 0, 0, 0.25); backdrop-filter: blur(4px); }
+        .btn-outline:hover { background-color: var(--bg-white); color: var(--primary-green); }
+
+        /* Hero Section with Background Video */
+        .hero {
+            position: relative;
+            padding: 180px 0 130px;
+            color: var(--bg-white);
+            text-align: center;
+            overflow: hidden;
+            background-color: var(--primary-green); /* სარეზერვო ფერი, სანამ ვიდეო ჩაიტვირთება */
+        }
+
+        .hero-video {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            min-width: 100%;
+            min-height: 100%;
+            width: auto;
+            height: auto;
+            transform: translate(-50%, -50%);
+            object-fit: cover;
+            z-index: 1;
+        }
+
+        /* მსუბუქი დაბნელება, რომ თეთრი ტექსტი ვიდეოზე კარგად გამოჩნდეს */
+        .hero-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(18, 36, 33, 0.45);
+            z-index: 2;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 3;
+        }
+
+        .hero-badge { display: inline-block; background: rgba(197, 160, 89, 0.25); border: 1px solid var(--accent-gold); color: #F3DFB9; padding: 6px 16px; border-radius: 50px; font-size: 13px; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 24px; backdrop-filter: blur(4px); }
+        .hero h1 { font-size: clamp(40px, 6vw, 68px); max-width: 850px; margin: 0 auto 24px; text-shadow: 0 2px 15px rgba(0,0,0,0.4); }
+        .hero p { font-size: 18px; max-width: 650px; margin: 0 auto 40px; color: #F2F5F4; text-shadow: 0 1px 10px rgba(0,0,0,0.4); }
+        .hero-buttons { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+
+        /* დანარჩენი სექციების სტილები */
+        section { padding: 90px 0; }
+        .section-header { text-align: center; max-width: 650px; margin: 0 auto 60px; }
+        .section-header h2 { font-size: 42px; color: var(--primary-green); margin-bottom: 16px; }
+        .section-header p { color: var(--text-muted); font-size: 16px; }
+        .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        .card { background: var(--bg-white); padding: 36px 30px; border-radius: 12px; border: 1px solid var(--border-light); }
+        .card-icon { width: 48px; height: 48px; background: #F4EFE6; color: var(--accent-gold); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 22px; margin-bottom: 20px; font-weight: bold; }
+        .card h3 { font-size: 24px; color: var(--primary-green); margin-bottom: 12px; }
+        .card p { color: var(--text-muted); font-size: 15px; }
+
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+            .hero { padding: 140px 0 90px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container nav-wrapper">
+            <a href="#" class="logo">Marry<span>Georgia</span></a>
+            <ul class="nav-links">
+                <li><a href="#why-georgia">Why Georgia</a></li>
+                <li><a href="#requirements">Requirements</a></li>
+                <li><a href="#packages">Packages</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="ru.html" class="lang-btn">RU</a></li>
+            </ul>
+            <a href="#contact" class="btn btn-primary">Consultation</a>
+        </div>
+    </header>
+
+    <section class="hero">
+        <!-- ფონის ვიდეო -->
+        <video class="hero-video" autoplay muted loop playsinline>
+            <source src="wedding.mp4" type="video/mp4">
+        </video>
+        
+        <!-- დაბნელების ფენა ტექსტის წასაკითხად -->
+        <div class="hero-overlay"></div>
+
+        <!-- მთავარი ტექსტი და ღილაკები -->
+        <div class="container hero-content">
+            <span class="hero-badge">Official & Internationally Recognized</span>
+            <h1>Get Legally Married in Georgia in Just 24 Hours</h1>
+            <p>No residency requirements, no long waiting periods, and minimal paperwork. Full legal assistance, witnesses, translation, and Apostille services in Tbilisi and Batumi.</p>
+            <div class="hero-buttons">
+                <a href="#packages" class="btn btn-primary">View Wedding Packages</a>
+                <a href="#contact" class="btn btn-outline">Contact Coordinator</a>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
