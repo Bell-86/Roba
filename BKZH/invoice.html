@@ -326,22 +326,22 @@
         </div>
         <div class="field">
           <label>ს/კ</label>
-          <input type="text" value="60001078665" readonly>
+          <input type="text" value="60001078665">
           <div class="print-text"></div>
         </div>
         <div class="field">
           <label>ტელეფონი</label>
-          <input type="text" value="+995 579 07 49 33" readonly>
+          <input type="text" value="+995 579 07 49 33">
           <div class="print-text"></div>
         </div>
         <div class="field">
           <label>ბანკი</label>
-          <textarea rows="1" oninput="autoResize(this)" readonly>TBC / საქართველო</textarea>
+          <textarea rows="1" oninput="autoResize(this)">TBC / საქართველო</textarea>
           <div class="print-text"></div>
         </div>
         <div class="field">
           <label>ანგარიშის ნომერი</label>
-          <input type="text" value="GE92TB7640745064300105/GE52BG0000000366117644" readonly>
+          <input type="text" value="GE92TB7640745064300105/GE52BG0000000366117644">
           <div class="print-text"></div>
         </div>
       </div>
@@ -351,27 +351,27 @@
         <h3>ტრანსპორტი / მძღოლი</h3>
         <div class="field">
           <label>მანქანა (მარკა)</label>
-          <input type="text" value="SCANIA" readonly>
+          <input type="text" value="SCANIA">
           <div class="print-text"></div>
         </div>
         <div class="field">
           <label>სახ. ნომერი</label>
-          <input type="text" value="LL101LU" readonly>
+          <input type="text" value="LL101LU">
           <div class="print-text"></div>
         </div>
         <div class="field">
           <label>მისაბმელის სახ. ნომერი</label>
-          <input type="text" value="LV101V" readonly>
+          <input type="text" value="LV101V">
           <div class="print-text"></div>
         </div>
         <div class="field">
           <label>საიდენტიფიკაციო</label>
-          <textarea rows="1" oninput="autoResize(this)" readonly>VLUR4X20009097710</textarea>
+          <textarea rows="1" oninput="autoResize(this)">VLUR4X20009097710</textarea>
           <div class="print-text"></div>
         </div>
         <div class="field">
           <label>მძღოლი</label>
-          <textarea rows="1" oninput="autoResize(this)" readonly>ბექა ჟვანია პ/ნ 60001078604 </textarea>
+          <textarea rows="1" oninput="autoResize(this)">ბექა ჟვანია პ/ნ 60001078604 </textarea>
           <div class="print-text"></div>
         </div>
       </div>
@@ -455,7 +455,10 @@
       <span>სულ ჯამი:</span>
       <input type="text" id="grandTotal" value="1150.00" readonly>
       <span class="print-text" style="font-size: 15px; font-weight: bold;"></span>
-      <span>აშშ დოლარი</span>
+      <select id="currencySelect" onchange="updateCurrency()">
+        <option value="აშშ დოლარი" selected>აშშ დოლარი</option>
+        <option value="ლარი">ლარი</option>
+      </select>
     </div>
 
     <!-- შენიშვნა -->
